@@ -14,3 +14,4 @@ Build one service and integrate.
 * Send notifications mail / message
 * Hosting - AWS
 * Progressive Web App
+* Admin settings page
